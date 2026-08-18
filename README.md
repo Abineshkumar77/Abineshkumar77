@@ -4,7 +4,7 @@
 
 ### 💻 Full-Stack Software Engineer | ⚡ FastAPI & React | ☁️ GCP Serverless
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=2E9EF7&center=true&vCenter=true&width=700&lines=Full+Stack+Engineer+%40+Yuvabe;React.js+%7C+Next.js+%7C+TypeScript;FastAPI+%7C+Python+Backend+Engineer;Building+on+GCP+Serverless;Always+Shipping..." />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=2E9EF7&center=true&vCenter=true&width=700&lines=Full+Stack+Engineer+;React.js+%7C+Next.js+%7C+TypeScript;FastAPI+%7C+Python+Backend+Engineer;Building+on+GCP+Serverless;Always+Shipping..." />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abineshkumar-venugopal/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abineshkumar2504@gmail.com)
